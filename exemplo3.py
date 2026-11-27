@@ -1,2 +1,3 @@
-nome = input("Digite seu nome: ")
-print (f"Seu nome e {nome.lower()}")
+nome1 = bool(input("Digite oq quiser"))
+nome2 = bool(input("Digite oq quiser dnv")) 
+print(not nome1)
